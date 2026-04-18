@@ -42,3 +42,4 @@ http://127.0.0.1:5000/
 
 > **Note:** `database.db` is created automatically on first run. No manual setup needed!
 # user-manegement-web-application
+# user-manegement-web-application
